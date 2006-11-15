@@ -1,0 +1,5 @@
+# Enacting formula
+ACTS SUPPLEMENT No. 1 10th February, 2009.
+ACTS SUPPLEMENT to The Southern Sudan Gazette No. 1 Volume I dated 10th February, 2009.
+Printed by Ministry Legal Affairs and Constitutional Development, by Order of the Government.
+Public Premises Eviction Act Act 4 LAWS OF SOUTHERN SUDAN THE PUBLIC PREMISES EVICTION ACT, 2006 ARRANGEMENT OF SECTIONS
