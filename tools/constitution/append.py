@@ -4,11 +4,16 @@ South Sudan (R-ARCSS), signed at Addis Ababa on 12 September 2018, as a referenc
 Article 8.2 of the Agreement provides that it shall be fully incorporated into the Transitional Constitution of the
 Republic of South Sudan, 2011 (as amended), and that its terms prevail over the Constitution in a conflict.
 
+With --part abyei it builds international/abyei-arbitration-award-2009/ instead: the operative part (Chapter V,
+Dispositif, paragraphs 770 to 773) of the Award of 22 July 2009 in the Arbitration regarding the Delimitation of
+the Abyei Area, which Article 1(2)(b) of the Constitution names to define the Abyei Area (see ABYEI below).
+
 Run from the repository root with standard-library Python 3.9 or later and poppler's pdftotext on PATH:
 
     python tools/constitution/append.py --src DIR            # write the text into international/r-arcss-2018/
     python tools/constitution/append.py --src DIR --check    # compare the folder in HEAD with the rebuilt text
     python tools/constitution/append.py --src DIR --commit   # write, then commit the folder and this file on HEAD
+    python tools/constitution/append.py --src DIR --part abyei [--check|--commit]
 
 What it does:
 
@@ -201,37 +206,177 @@ def build(src):
     return files, paras
 
 
+ABYEI = """Abyei Award (--part abyei). Source: the Award as published by the United Nations in Reports of International
+Arbitral Awards, vol. XXX, pp. 145-416 (ABYEI_URL), read with `pdftotext -layout -enc UTF-8`. The Dispositif runs
+from "Chapter V. Dispositif" to the signatures. Line-end hyphens in it are all word breaks of the typesetting and
+are closed up; running heads, page numbers and the volume's footnotes (two notes on the preceding paragraphs and
+the Secretariat's note on where the map is kept) are dropped, with the footnote marks. The reference-point table
+of paragraph 772 is set as a Markdown table. Files: chapter-5.md, para-770.md to para-773.md (each under its section heading, A to D),
+signature.md and README.md.
+"""
+ABYEI_URL = 'https://legal.un.org/riaa/cases/vol_XXX/145-416.pdf'
+ABYEI_SHA256 = '4db79ef7f2439ab0d1fc5c9a3956cde4ae45820168d9bbebd5ee5c5c2b3e4bd1'
+ABYEI_OUT = Path('international/abyei-arbitration-award-2009')
+ABYEI_AUTHOR = ('Abyei Arbitration Tribunal', 'abyei-award-2009@pca-cpa.invalid')
+ABYEI_README = """# Abyei Arbitration: Final Award of 22 July 2009 (operative part)
+
+Reference text named by the Constitution. Article 1(2)(b) of the Transitional Constitution, 2011 defines the Abyei
+Area as the territory of the nine Ngok Dinka chiefdoms transferred from Bahr el Ghazal Province to Kordofan Province
+in 1905 "as defined by the Abyei Arbitration Tribunal Award of July 2009".
+
+- Final Award in the Arbitration regarding the Delimitation of the Abyei Area between the Government of Sudan and
+  the Sudan People's Liberation Movement/Army, made by the Tribunal under the Permanent Court of Arbitration at
+  The Hague on 22 July 2009.
+- Held here: Chapter V, Dispositif (paragraphs 770 to 773: the decision on each boundary, the map, the reference
+  points and costs) and the signature block. The reasoning (paragraphs 1 to 769), the dissenting opinion and the
+  maps of Appendices 1 and 2 are not reproduced.
+- Source: United Nations, Reports of International Arbitral Awards, vol. XXX, pp. 145-416,
+  <{url}> (sha256 `{sha}`), retrieved 2026-12-10. The volume's footnotes and running heads are omitted.
+
+Rebuilt by `tools/constitution/append.py --part abyei`.
+"""
+
+
+def build_abyei(src):
+    pdf = Path(src) / 'riaa-xxx-145-416.pdf'
+    if not pdf.exists():
+        req = urllib.request.Request(ABYEI_URL, headers={'User-Agent': 'Mozilla/5.0'})
+        pdf.write_bytes(urllib.request.urlopen(req, timeout=120).read())
+    digest = hashlib.sha256(pdf.read_bytes()).hexdigest()
+    if digest != ABYEI_SHA256:
+        sys.exit('unexpected source file: sha256 ' + digest)
+    text = subprocess.run(['pdftotext', '-layout', '-enc', 'UTF-8', str(pdf), '-'], capture_output=True,
+                          check=True).stdout.decode('utf-8').replace('\r\n', '\n').replace('\f', '\n')
+    text = re.sub(r'[\u2000-\u200a\u00a0]', ' ', text)
+    lines = text.split('\n')
+    start = max(i for i, l in enumerate(lines) if l.strip() == 'Chapter V. Dispositif')
+    end = next(i for i in range(start, len(lines)) if lines[i].strip() == 'Acting Registrar')
+    keep = []
+    for l in lines[start + 1:end + 1]:
+        t = l.strip()
+        if not t or re.fullmatch(r'\d+', t) or re.fullmatch(r'(\d+\s+)?(government of sudan/|sudan people.s liberation '
+                                                            r'movement/army|delimitation of abyei area)(\s+\d+)?', t):
+            continue
+        if re.match(r'^\d{4}\*? ', t) or t.startswith('of this volume.'):
+            continue  # footnotes of the printed volume
+        keep.append(l)
+    paras, cur = {}, None
+    table, sig = [], []
+    i = 0
+    body = []
+    while i < len(keep):
+        t = keep[i].strip()
+        if t.startswith('Point  Latitude'):
+            j = i + 1
+            while not keep[j].strip().startswith('\u2020 Note'):
+                j += 1
+            table = keep[i:j + 2]
+            body.append('@TABLE@')
+            i = j + 2
+            continue
+        if body and any(b.startswith('Done at') for b in body):
+            body.extend(x for x in re.split(r'\s{2,}', t) if x)
+        else:
+            body.append(t)
+        i += 1
+    joined = []
+    for t in body:
+        if joined and re.search(r'[A-Za-z]-$', joined[-1]) and not t.startswith(('(', '@')) \
+                and not re.match(r'^(\d+\.|[A-Z]\. )', t):
+            joined[-1] = joined[-1][:-1] + t
+        elif joined and joined[-1] and not re.match(r'^(\d+\.\s|\(\w\)\s|[A-D]\. |@|Done at|Dated:|\[Signed\]|Professor|H\.E\.|Mr\.|Presiding|Acting)', t) \
+                and not re.match(r'^(\([a-e]\)|[A-D]\.) ', joined[-1]):
+            joined[-1] += ' ' + t
+        else:
+            joined.append(t)
+    files = {}
+    current = None
+    for t in joined:
+        t = re.sub(r'\s+', ' ', t).replace('.*1270', '.')
+        m = re.match(r'^(77\d)\.\s+(.*)$', t)
+        if m:
+            current = 'para-%s.md' % m.group(1)
+            files[current] = ['# Paragraph %s' % m.group(1), '## ' + files['_heads'][-1], m.group(2)]
+        elif t.startswith('Done at'):
+            current = 'signature.md'
+            files[current] = ['# Signature', t]
+        elif re.match(r'^[A-D]\. ', t):
+            files.setdefault('_heads', []).append(t)
+            continue
+        elif t == '@TABLE@':
+            rows = ['| Point | Latitude (N) | Longitude (E) | Description |', '| --- | --- | --- | --- |']
+            rows += TABLE_ROWS
+            files[current] += rows + [TABLE_NOTE]
+        else:
+            if current == 'signature.md':
+                # two signatures printed side by side on one line
+                t = t.replace('Al-Khasawneh Professor', 'Al-Khasawneh\nProfessor').replace('Reisman Judge', 'Reisman\nJudge')
+            files[current].append(t)
+    heads = files.pop('_heads', [])
+    out = {k: '\n'.join(v) + '\n' for k, v in files.items()}
+    out['chapter-5.md'] = '# Chapter V. Dispositif\n'
+    out['README.md'] = ABYEI_README.format(url=ABYEI_URL, sha=ABYEI_SHA256)
+    return out, heads, table
+
+
+TABLE_ROWS = [
+    '| 1 | 9\u00b047\u2019 N\u2020 | 27\u00b050\u201900\u201d E | Intersection of the Kordofan-Darfur boundary, as it was '
+    'defined on 1 January 1956, with the line of longitude |',
+    '| 2 | 10\u00b010\u201900\u201d N | 27\u00b050\u201900\u201d E | Intersection of the lines of latitude and longitude '
+    'as determined by the Tribunal |',
+    '| 3 | 10\u00b010\u201900\u201d N | 29\u00b000\u201900\u201d E | Intersection of the lines of latitude and longitude '
+    'as determined by the Tribunal |',
+    '| 4 | 9\u00b040\u2019 N* | 29\u00b000\u201900\u201d E | Intersection of the Kordofan-Upper Nile boundary, as it '
+    'was defined on 1 January 1956, with the line of longitude |',
+]
+TABLE_NOTE = ('\u2020 Note: these latitude values are approximate only and have been derived graphically from maps '
+              'submitted by the Parties.')
+
+
+PARTS = {
+    'r-arcss': dict(out=OUT, author=AUTHOR, date='2018-09-12T12:00:00+03:00', msg=(
+        'Revitalised Agreement on the Resolution of the Conflict in the Republic of South Sudan (R-ARCSS), '
+        'signed 2018-09-12: reference text named by the Constitution\n\n'
+        'Text as signed, from the IGAD-issued document published by the PA-X Peace Agreements Database.\n\n'
+        'In-force: 2018-09-12\nSource: %s\nKind: reference\n' % PDF_URL)),
+    'abyei': dict(out=ABYEI_OUT, author=ABYEI_AUTHOR, date='2009-07-22T12:00:00+02:00', msg=(
+        'Abyei Arbitration Final Award of 2009-07-22, operative part: reference text named by the Constitution '
+        '(Article 1(2)(b))\n\n'
+        'Chapter V (Dispositif), paragraphs 770 to 773, from the Reports of International Arbitral Awards, '
+        'vol. XXX.\n\n'
+        'In-force: 2009-07-22\nSource: %s\nKind: reference\n' % ABYEI_URL)),
+}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--src', required=True)
+    ap.add_argument('--part', choices=sorted(PARTS), default='r-arcss')
     ap.add_argument('--check', action='store_true')
     ap.add_argument('--commit', action='store_true')
     args = ap.parse_args()
-    files, paras = build(args.src)
+    part = PARTS[args.part]
+    out = part['out']
+    files = build(args.src)[0] if args.part == 'r-arcss' else build_abyei(args.src)[0]
     if args.check:
         ok = 0
         for name, text in files.items():
-            path = OUT / name
+            path = out / name
             held = subprocess.run(['git', 'show', 'HEAD:' + path.as_posix()], capture_output=True).stdout.decode('utf-8')
             ok += held == text
         print('%d/%d files match HEAD' % (ok, len(files)))
         return
-    OUT.mkdir(parents=True, exist_ok=True)
+    out.mkdir(parents=True, exist_ok=True)
     for name, text in files.items():
-        (OUT / name).write_bytes(text.encode('utf-8'))
+        (out / name).write_bytes(text.encode('utf-8'))
     print(len(files), 'files written')
     if args.commit:
         head = int(subprocess.run(['git', 'log', '-1', '--format=%ct'], capture_output=True, text=True).stdout)
-        env = dict(os.environ, GIT_AUTHOR_NAME=AUTHOR[0], GIT_AUTHOR_EMAIL=AUTHOR[1],
-                   GIT_AUTHOR_DATE='2018-09-12T12:00:00+03:00',
-                   GIT_COMMITTER_DATE='@%d +0000' % max(int(time.time()), head + 1))
-        subprocess.run(['git', 'add', '--sparse', '--', OUT.as_posix(), 'tools/constitution/append.py'], check=True)
-        msg = ('Revitalised Agreement on the Resolution of the Conflict in the Republic of South Sudan (R-ARCSS), '
-               'signed 2018-09-12: reference text named by the Constitution\n\n'
-               'Text as signed, from the IGAD-issued document published by the PA-X Peace Agreements Database.\n\n'
-               'In-force: 2018-09-12\nSource: %s\nKind: reference\n' % PDF_URL)
+        env = dict(os.environ, GIT_AUTHOR_NAME=part['author'][0], GIT_AUTHOR_EMAIL=part['author'][1],
+                   GIT_AUTHOR_DATE=part['date'], GIT_COMMITTER_DATE='@%d +0000' % max(int(time.time()), head + 1))
+        subprocess.run(['git', 'add', '--sparse', '--', out.as_posix(), 'tools/constitution/append.py'], check=True)
         subprocess.run(['git', '-c', 'user.name=Lexifina', '-c', 'user.email=south-sudan-law@lexifina.com',
-                        'commit', '-q', '-m', msg], check=True, env=env)
+                        'commit', '-q', '-m', part['msg']], check=True, env=env)
 
 
 if __name__ == '__main__':
