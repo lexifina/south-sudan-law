@@ -1,0 +1,43 @@
+# FIRST SCHEDULE
+PART I. PROHIBITEDIMPORTS 1. Falsemoneyandcounterfeitcurrencynotesandcoinsandanymoneynotbeing oftheestablishedstandardinweightorfineness.
+2.
+Pornographicmaterialsinallkindsofmedia,indecentorobsceneprintedpaintings,books,ca rds,lithographsorotherengravings,andanyotherindecentor obscenearticles.
+3. Matchesinthemanufactureofwhichwhitephosphoroushasbeenemployed.
+4. AnyarticlemadewithoutproperauthoritywiththeArmorialEnsignsorcourt of coat ofArmsof the RSS orhavingsuchEnsignsorArmssocloselyresembling themastobecalculatedtodeceive.
+5. Distilled beverages containing essential oils or chemical products, which are injurious to health, including thijone, star arise, benzoic aldehyde, salicyclic esters,hyssopandabsinthe.Providedthatnothinginthisparagraphshallapplyto"Aniseand Anisette"liquerscontainingnotmorethan0.1percentumofoilofaniseanddistillatesfromeither pimpinellaanisumorthestar arisealliciumverum.
+6. Narcoticdrugsunderinternationalcontrol.
+7. Hazardouswastesandtheirdisposalasprovidedforunderthebaseconventions.
+8. Allsoapsandcosmeticproductscontainingmercury.
+9. UsedtyresforlightCommercialvehiclesandpassengercars.
+10. Counterfeitgoodsofallkinds.
+11. ThefollowingAgriculturalandIndustrialChemicals:
+(a) AgriculturalChemicals 2.4-T Aldrin Caplafol ChlordirneformlChlorobenxilatelDDT Dieldrin 1.2-Dibroacethanel(EDB) Flouroacelamide HCH Hiplanchlor Hoscachlorobenzene Lindone Mercurycompounds Monocrolophs(certainformulations) Methamidophos Phospharrmion Methyl-parathion Parathion (b) IndustrialChemicals Crocidolite Polychlorominatelbiphenyls(PBB) PolyuchorintedBiphenyls(PCB) PolychlororinatedTerphyenyls(PCT Tris(2.3dibromopropyl)phosphate Methylbromide(tobephasedoutinaccordancewiththeMontreal Protocolby2007).
+PART II.RESTRICTEDIMPORTS 1. AllgoodstheimportationofwhichisforthetimebeingregulatedunderthisAct byanywrittenlaw in South Sudan.
+2. Postalfrankingmachinesexceptandinaccordancewiththetermsofawritten permitgrantedbyacompetentauthority.
+3. Trapscapableofkillingorcapturinganygameanimalexceptandinaccordance withthetermsofawrittenpermitgranted by the Ministry responsible for wildlife.
+4. Unwroughtpreciousmetalsandpreciousstones.
+5. Arms and ammunition 6. Osseinandbonestreatedwithacid.
+7. Otherbonesandhorn-cores,unworkeddefatted,simplyprepared(butnotcut toshape)degelatinized,powderandwasteoftheseproducts.
+8. Ivory,elephantunworkedorsimplypreparedbutnotcuttoshape.
+9. Teeth,hippopotamus,unworkedorsimplypreparedbutnotcuttoshape.
+10. Horn,rhinoceros,unworkedorsimplypreparedbutnotcuttoshape 11. Otherivoryunworkedorsimplypreparedbutcuttoshape.
+12. Ivorypowderandwaste.
+13. Tortoise shell, whalebone and whalebone hair, horns, antlers, hoovers, nail, clawsandbeaks,unworkedorsimplypreparedbutnotcuttoshape,powderand wasteoftheseproducts.
+14. Coral and similar materials, unworked or simply prepared but not otherwise worked shells of molasses, crustaceans or echinoderms and cattle-bone, unworkedorsimplypreparedbutnotcuttoshapepowderandwastethereof.
+15. Naturalspongesofanimalorigin.
+16. Spent(irradiated)fuelelements(cartridges)ofnuclearreactors.
+17. Workedivoryandarticlesofivory.
+18. Bone,tortoiseshell,horn,antlers,coral,mother-ofpearlandotheranimalcarving material, and articles of these materials (including articles obtained by moulding).
+19. Ozone Depleting Substances under the Montreal Protocol (1987) and the ViennaConvention(1985).
+20. Geneticallymodifiedproducts.
+21. Non-indigenousspeciesoffishoreggofprogeny.
+22. EndangeredSpeciesofWorldFloraandFaunaandtheirproductsinaccordance withCITESMarch1973andamendmentsthereof.
+23. Commercialcasings(Secondhandtyres).
+24. Allpsychotropicdrugsunderinternationalcontrol.
+25. Historicalartefacts.
+26. GoodsspecifiedunderChapter36oftheCustomsNomenclature(forexample, percuassioncaps,detonators,signallingflares).
+27. Partsofgunsandammunition,ofbasemetal(SectionXVoftheHarmonised CommodityDescriptionandCodingSystem),orsimilargoodsofplasticsunder Chapter39oftheCustomsNomenclature.
+28. Armouredfighting vehicles under heading No 8710 of the Customs Nomenclature.
+29. Telescope sights or other optical devices suitable oruse with arms, unless mountedonafirearmorpresentedwiththefirearmonwhichtheyaredesigned tobemountedunderChapter90oftheCustomsNomenclature.
+30. Bows, arrows, fencing foils or toys under Chapter 95 of the Customs Nomenclature.
+31. Collector'spiecesorantiquesofgunsandammunitionunderheadingNo9705 or9706oftheCustomsNomenclature.
