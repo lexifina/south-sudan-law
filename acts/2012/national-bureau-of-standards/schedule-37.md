@@ -1,0 +1,10 @@
+# SCHEDULE
+PROCEEDINGS OF THE NATIONAL BUREAU OF STANDARDS COUNCIL (1) The Chairperson of the Bureau of Standards Council or, in his or her absence, the secretary shall convene meetings of the Bureau of Standards Council at least once in every four months, and whenever he or she receives a written request signed by at least five members.
+(2) The chairperson shall preside at every meeting of the Bureau of Standards Council and in his or her absence the Minister shall designate one of the members of the Bureau of Standards Council to preside at the meeting.
+(3) The quorum of the Bureau of Standards Council shall be Seven members.
+(4) Subject to this Act, the Bureau of Standards Council shall regulate its own procedure.
+(5) All questions before the Bureau of Standards Council shall be decided by consensus or, where this fails, by a majority of the members present.
+(6) Except insofar as may be necessary for the purposes of giving effect to any decision of the Bureau of Standards Council, confidentiality shall be maintained in all proceedings conducted by Bureau of the Standards Council.
+(7) The Bureau of Standards Council may act notwithstanding a vacancy in its membership and the presence or participation of a person not entitled to be present at or to participate in the proceedings of the Bureau of Standards Council shall not invalidate those proceedings.
+(8) A member of the Bureau of Standards Council shall declare to the Bureau of Standards Council, the nature and extent of all conflicts of interest or potential conflicts of interest, if any, with his or her duties or interests as a member of the Bureau of Standards Council.
+(9) Where the Bureau of Standards Council, is satisfied that a member of the Bureau of Standards Council is unable to carry out his or her duties properly and effectively on account of any conflict of interest or potential conflict of interest referred to in paragraph (8), the Bureau of Standards Council may direct that member to abstain from taking part in any proceedings relating to any matter affected by his or her conflict of interest or potential conflict of interest.
