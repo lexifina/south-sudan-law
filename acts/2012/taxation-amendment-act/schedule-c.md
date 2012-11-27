@@ -1,0 +1,2 @@
+# SCHEDULE C
+SURTAX RATES No Base of suftax Surtax rate Personal Income Tax Thirty percent (30%) payment under . Taxation Act2009 Excise Tax payment under Thirfy percent (30%) Taxation Act2009 Surtax is a tax levied upon a tax, or a tax levied upon income. For example, if your monthly tax is SSP 100; a Surtax of 30%o equal to SSP 30 (i.e. 100 x 30%) giving a new total tax of SSP 130 per rnonth (100 + 30).
