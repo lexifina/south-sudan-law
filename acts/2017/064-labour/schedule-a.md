@@ -1,0 +1,49 @@
+# SCHEDULE A
+Factories and Industrial Operations 1. Factories 2. Electrical works 3. Building operations, which are carried out on commercial basis. The same includes construction, demolition, maintenance of premises and making of barricades, excavation and macadamizing of roads;
+4. Works and operations done in Boats, steamers, docks where mechanical power is used;
+5. Loading and unloading, transport of goods or work inside a warehouse;
+6. Agricultural or forestry works etc.
+7. Mining and quarries works;
+8. Land, river or air transport works;
+9. Office, shops or places of amusement works;
+10. Occupational health works.
+APPENDIX B Employment Contract Term and Conditions 1. Parties to the Contract of Employment a. Employer/Employer's Representative: -----------------------------------------------------b. Employee Name:------------------------------------------------------------------------------c. Date When these details are current:--------------------------------------------------------d. Date of issue of this Contract:---------------------------------------------------------------e. Date of commencement of employment:---------------------------------------------------f. Date when continuous employment begun:-------------------------(No previous employment with any previous employer counts as continuous employment.)
+2. Post Title:--------------------------------------------------------------------------------------- 2.0 Normal place/location of Work:------------------------------------------------------------ 2.1 When considered necessary or appropriate, your Job Description (see attached sheet), may from time to time be amended and in addition to the duties set out in it you may be required to undertake such other reasonable duties as are within your skill and competence and consistent with your post title.
+2.2 The Supervisor referred to in this contract is… (in his absence, you will report to …) or such other post holder as may from time to time be notified you by or on behalf of your employer.
+3. Probation Period Confirmation of your appointment shall be subject to satisfactory completion of a period of probationary service of three (3) months. During your probationary service you will be expected to establish your suitability for the post. This period of probationary service may be extended if your employer feels that you have not achieved a satisfactory level, but have the potential to do so. If you or the ... decides that your suitability for the work is not established during the probationary period, ... may terminate your appointment at the end of the first or second month.
+4. COMPENSATION PACKAGE 4.1 Salary 4.1.1 Your basic pay is----------- per month, with------------ as housing allowance, and-------- ----- as Cost of Living Allowance (COLA); making a total of--------per month 4.1.2 Your salaries are reviewed annually to take effect from June 1st each year. This review shall include a ------% increment to your basic pay following a successful performance appraisal and if recommended by the supervisor and advised by Executive Director.
+4.1.3 Salaries are paid monthly by cash/cheque/bank credit transfer. If monthly, on the 30th.
+Your pay advice will show your basic pay, any deductions for Income Tax/Pension, Social Insurance, and amount of Net Pay.
+4.1.4 If you have any queries about your salary these should be raised in the first instance with the Director for human resources directly or through your respective supervisors.
+4.2 EXPENSES You will be reimbursed for all agreed expenses necessary incurred in the performance of your duties.
+5. HOURS OF WORK 5.1 Your normal working weeks are 52 beginning Monday through to Friday, and 40 hours per a week starting from 8 A.M to 5 P.M everyday or as agreed between you and your supervisor. Where necessary you are expected to be cooperative in working outside the stipulated weeks, and hours.
+6. PERSONAL PREPARATION, IN-SERVICE TRAINING, STUDY LEAVE AND PERSONAL DEVELOPMENT In addition to time for study and preparation you are encouraged to consider in-service opportunities for training, study leave when permitted, and personal development. Such opportunities should be discussed with your Supervisor. Consideration will be given to meeting the costs in whole or in part.
+6.1 Time Off in Lieu: If you are required and need to work hours in excess of your normal working week, you will be entitled to time off in lieu on an equal time basis, as agreed with your supervisor.
+6.2 Overtime: All junior employees are entitled to overtime, but this should be agreed and endorsed before hand by the immediate supervisor. There is NO overtime for senior employees. Senior employees may be entitled to some form of incentives on limited and on individual basis.
+7. SOCIAL INSURANCE SCHEME A contracting-out certificate with the social insurance company shall be in force unless ...
+senior management decides for an alternative.
+You will be contracted into a locally established Social Insurance Scheme (SIS) for which deductions shall automatically be made by ... Finance Unit. Other pension arrangements may be made at the discretion of ... and for the good of the employee.
+8. ANNUAL LEAVE ENTITLEMENTS 8.1 The Holiday Year is from June 1st to 31st of May of the following year.
+8.2 Your Annual Leave entitlement is--------------days. (This cannot be less than 20 days.)
+8.3 If less than 12 months service has accrued by the last day of (month) ------------in any year, then a proportionate holiday entitlement is calculated i.e. 1/12th of the Annual Leave entitlement for each completed calendar month of service.
+8.4 No leave should be taken before the completion of the probationary period, unless otherwise authorized by your Supervisor.
+8.5 Your holiday entitlement is to be taken in the holiday year in which it has accrued, unless it has been deferred by agreement with your Supervisor.
+8.6 Your holidays must be agreed with your Supervisor as early as possible and at least one month in advance, except in exceptional circumstances.
+8.7 On termination of employment you may be required to take annual leave during the period of notice. You will not be paid for any holiday that has accrued but which it has not been possible to take prior to the effective date of termination. You will be required to refund any salary paid in respect of holiday taken in excess of that which has accrued by the effective date of termination.
+9. COMPASSION LEAVE 9.1 If you suffer bereavement of a close relative, you may be granted bereavement leave of up to seven days.
+9.2 Your Supervisor may also grant bereavement leave in other appropriate cases.
+10. MATERNITY LEAVE 10.1 A ... cadre or employee irrespective of her length of service or hours of work in ... is entitled to:
+10.1.1 3 months or 90 days of maternity leave, and 11.1.2 Return to work in the same or similar post without any prejudice.
+10.2 A ... cadre or employee with two years service at the beginning of the eleventh week before the expected week of childbirth (EWC), shall also have the right to return to work at any time, within the specified weeks from the date of confinement.
+10.3 A ... cadre or employee is also entitled to time off for antenatal care, irrespective of their length of service.
+11. PATERNITY LEAVE In consultation with your supervisor a ... male employee shall be offered two weeks paid leave for either of the following purposed subject to the following requirements:
+11.1 Paternity Leave That the leave is taken within the six months after the expected date of confinement or childbirth.
+12. SICKNESS AND SICK PAY 12.1 Notification of Absence If you are unable to attend work for any reason whatsoever you must contact your Supervisor as soon as possible [preferably before noon] on the first day of absence so as not to lose part of your sick pay.
+12.2 Evidence of Incapacity to Work If you are ill seven days or less, you should obtain and complete a self-certificate form obtainable from either your employer or from the local Benefits Agency and forward it to your Supervisor. On the first day of your return to work you should report to your Supervisor, or, if your Supervisor is unavailable, the most senior officer or member of staff available, and explain in full the reason for the absence. If you have not already completed a selfcertification form for the first seven days of absence, including days on which you would not normally work, you will then be required to complete a self-certification form.
+If sickness absence continues for more than seven days you must obtain a medical certificate from your doctor and forward it without delay to … Human Resource unit. Further certificates must be submitted to cover each week for as long as the illness lasts.
+In cases of persistent absences for whatever reason ... reserves the right to request medical evidence for periods of absence of less than seven days.
+... also reserves the right, when considered appropriate, to request you to attend a medical examination by a medical practitioner of ...'s choice.
+13. MEDICAL TREATMENT Appointments for visiting the Doctor, Dentist etc., should, whenever possible, be made outside working hours.
+Where an appointment can only be arranged in working time, authorization to attend must be obtained from your Supervisor, or, if your Supervisor is unavailable, the most senior officer or member of staff available. In these circumstances you will be expected to request an appointment in the early morning or late afternoon.
+14. PUBLIC DUTIES 14.1 Time off for Public Duties Any arrangements for this, other than to comply with statutory requirements, are at the discretion of ... Executive Director.
+If the duties entail the payment of allowances to you, then, if your salary has continued to be paid by ..., any such allowances are to be paid over to ... finance unit.
