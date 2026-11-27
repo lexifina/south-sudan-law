@@ -1,0 +1,27 @@
+{
+  "corpus": "ss/national/acts",
+  "name": "South Sudan law: the Transitional Constitution and the Acts of South Sudan (and of Southern Sudan before 2011) as enacted, from the Ministry of Justice and Constitutional Affairs' prints",
+  "label": "South Sudan",
+  "language": "en",
+  "dates": {
+    "commit": "in-force",
+    "other_trailers": [
+      "In-force-basis",
+      "Source",
+      "Kind",
+      "Source-status"
+    ],
+    "time": "12:00 Africa/Juba"
+  },
+  "in_force_trailer": "In-force",
+  "has_future_branch": false,
+  "author": "the enacting Act",
+  "citation": {
+    "file": "((?:acts|subsidiary)/[0-9]{4}/[^/]+|constitution)/(?:sec|art)-0*([0-9]+[a-z]*)\\.md",
+    "cites": "(^|[^0-9])(section|s\\.?|article|art\\.?) ?{n}\\b"
+  },
+  "sources": [
+    "https://mojca.gov.ss/laws-of-the-republic-of-south-sudan/",
+    "https://faolex.fao.org/"
+  ]
+}
