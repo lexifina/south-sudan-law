@@ -21,7 +21,14 @@ that day comes from:
 - `signature`: the day printed in the act itself (the gazette's "Signed on" margin note, or the assent page);
 - `faolex-record`: the signature day FAOLEX's record of the act gives;
 - `gazette-publication`: the day of the Acts Supplement that printed the act, when the print does not date the
-  signature: the act was in force by that day at the latest.
+  signature: the act was in force by that day at the latest;
+- `issue`: for regulations, orders and circulars that come into force on signature or issue, the day the print
+  says it was issued or signed (e.g. "Issued by the National Communications Authority on 29th December, 2016").
+
+Regulations and other instruments made under an Act are read from the issuing body's own site (the National
+Communication Authority, the Bank of South Sudan, the Ministry of Petroleum); where the body no longer serves an old
+link, from the Internet Archive's capture of that link (the commit's `Retrieved-via:` trailer). A short instrument
+without numbered sections is kept whole in `text.md`.
 
 An act with none of these is held back (below). No date in this repository is the day we downloaded anything.
 
